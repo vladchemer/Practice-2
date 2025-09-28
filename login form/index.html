@@ -1,0 +1,68 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <header>
+      <h1>Welcome to Our Service</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Pop-up -->
+      <div class="pop-up hidden">
+        <div class="pop-up-content">
+          <span class="close-button">&times;</span>
+          <h2>Success</h2>
+          <p>Registration successful!</p>
+          <div class="user-name">x</div>
+          <button class="close">Close</button>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <form id="form" action="">
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <label for="name">First Name:</label><br />
+          <input type="text" id="name" name="name" placeholder="Olena" required /><br />
+
+          <label for="email">Gmail:</label><br />
+          <input type="email" id="email" name="email" placeholder="example@gmail.com" required /><br />
+
+          <label for="password">Password:</label><br />
+          <input type="password" id="password" name="password" placeholder="......" required /><br />
+        </fieldset>
+
+        <br />
+        <button type="submit">Submit</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2024 My Website. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Support</a>
+      </div>
+    </footer>
+
+    
+    <script type="module" src="./index.js"></script>
+
+  </body>
+  </html>
+  </html>
